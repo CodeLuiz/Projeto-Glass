@@ -1,15 +1,15 @@
 {
-  "title": "Light, fast & responsive",
-  "text": "This template is ready to use, so you don't need to change anything at a component level, unless you want to customize the default styling.",
+  "title": "Sobre o projeto",
+  "text": "O Eglass é um projeto desenvolvido com o objetivo de melhorar a mobilidade e a segurança de pessoas com deficiência visual, oferecendo mais autonomia no dia a dia.",
   "section": [
     {
-      "title": "Why Antd?",
-      "content": "Ant Design is a React UI library that has a lot of easy-to-use components for building elegant UI.",
+      "title": "E o sistema?",
+      "content": "O sistema utiliza microcontroladores e sensores de detecção de objetos (-------), capazes de identificar obstáculos em um raio de até 5 metros.",
       "icon": "notes.svg"
     },
     {
-      "title": "Why styled-components?",
-      "content": "Styled Components gives you total control over your components.",
+      "title": "Funcionamento",
+      "content": "Quando um objeto é detectado, o dispositivo emite sinais sonoros para alertar o usuário, ajudando a evitar colisões e permitindo uma locomoção mais segura e confiante.",
       "icon": "notes.svg"
     }
   ]

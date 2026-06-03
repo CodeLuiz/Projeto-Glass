@@ -1,12 +1,12 @@
 {
-  "title": "Landing page template for developers & startups",
-  "text": "Beautifully designed templates using React.js, ant design and styled-components! Save weeks of time and build your landing page in minutes.",
+  "title": "Projeto Óculos",
+  "text": "Criamos um óculos inteligente capaz de detectar objetos em tempo real, ajudando pessoas com deficiência visual a se locomoverem com mais segurança e autonomia.",
   "button": [
     {
-      "title": "Explore"
+      "title": "Ver"
     },
     {
-      "title": "Learn more",
+      "title": "Ler Mais",
       "color": "#fff"
     }
   ]
